@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:6a11cb,100:2575fc&height=230&section=header&text=Jatin%20Khetan&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Web%2C%20Mobile%20%26%20AI&descAlignY=58&animation=fadeIn" width="100%" alt="Jatin Khetan"/>
+<img src="./header.svg" width="100%" alt="Jatin Khetan"/>
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5CFF&center=true&vCenter=true&width=600&lines=I+build+production+web+%26+mobile+apps;Co-founder+%40+GLAd+Studio;President+%40+Datum;400%2B+DSA+problems+solved+on+LeetCode" alt="Typing intro"/>
 
@@ -92,7 +93,7 @@ Desktop file manager with NLP-based classification and automatic organization.<b
 
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=khetanjatin&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=khetanjatin&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=110&section=footer" width="100%" alt=""/>
 </div>
